@@ -1,0 +1,5 @@
+docker run --publish 80:80 nginx
+
+dcoker build --tag myimage .
+
+docker run --publish 8080:80 myimage
